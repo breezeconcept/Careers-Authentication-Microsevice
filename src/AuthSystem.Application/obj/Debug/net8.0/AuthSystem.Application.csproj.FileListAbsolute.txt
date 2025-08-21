@@ -1,0 +1,16 @@
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Application.deps.json
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Application.dll
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Application.pdb
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Domain.dll
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\bin\Debug\net8.0\AuthSystem.Domain.pdb
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.csproj.AssemblyReference.cache
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.AssemblyInfoInputs.cache
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.AssemblyInfo.cs
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.sourcelink.json
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSyst.810430FD.Up2Date
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.dll
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\refint\AuthSystem.Application.dll
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\AuthSystem.Application.pdb
+C:\Users\User\Documents\PROJECTS\C - SHARP\PROJECT THREE\Auth Microservice\src\AuthSystem.Application\obj\Debug\net8.0\ref\AuthSystem.Application.dll
